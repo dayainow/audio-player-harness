@@ -29,6 +29,10 @@ React / Next.js 앱의 **오디오 플레이어 전역 스토어**에 트랙을 
 
 ## 설치
 
+### pudding_front 연동
+
+`examples/pudding-front/`에 pudding 전용 어댑터·페이지 스니펫이 있습니다. [README](examples/pudding-front/README.md) 참고.
+
 ### 모노레포 (권장)
 
 ```bash
